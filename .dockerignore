@@ -1,0 +1,14 @@
+node_modules
+.git
+.github
+.env
+.env.*
+!.env.example
+npm-debug.log
+.DS_Store
+.next
+dist
+build
+.output
+.svelte-kit
+thunderbase.json
