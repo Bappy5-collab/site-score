@@ -4,7 +4,6 @@ import { useEffect, useState } from 'react';
 import { DataGrid, GridColDef } from '@mui/x-data-grid';
 import { adminService } from '@/services/adminService';
 import { CircularProgress, Box } from '@mui/material';
-
 interface ScanRow {
   id: string;
   url: string;
@@ -15,6 +14,8 @@ interface ScanRow {
   userEmail: string;
   createdAt: string;
 }
+
+
 
 const AdminScansTable: React.FC = () => {
   const [scans, setScans] = useState<ScanRow[]>([]);
