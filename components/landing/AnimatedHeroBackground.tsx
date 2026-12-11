@@ -10,6 +10,8 @@ import SecurityIcon from '@mui/icons-material/Security';
 import TrendingUpIcon from '@mui/icons-material/TrendingUp';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
 
+
+// test comment
 // Floating AI / website-themed icons that drift gently behind the hero content.
 const FLOATING = [
   { Icon: SearchIcon, top: '20%', left: '7%', delay: 0, duration: 7, hideXs: false },
